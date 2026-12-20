@@ -1,22 +1,4 @@
 theme: jekyll-theme-cayman
 title: Homepage
 description: Not much to see yet... Experiment in progress.
-
-# These settings control how pages and collections are included in the site
-defaults:
-  # _pages
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: single
-      author_profile: true
-  # _About
-  - scope:
-      path: ""
-      type: About
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
+permalink: pretty
