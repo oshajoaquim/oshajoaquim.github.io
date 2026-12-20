@@ -1,0 +1,26 @@
+name: PR Preview Artifact
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR branch
+        uses: actions/checkout@v4
+
+      - name: Stage static site
+        run: |
+          mkdir -p dist
+          # Copy your static files into dist/ (adjust if your files are in a subfolder)
+          cp -r index.html assets css js _posts 2>/dev/null || true
+          cp index.html dist/
+
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: site-preview-pr-${{ github.event.number }}
+          path: dist/
+          retention-days: 7
