@@ -21,7 +21,7 @@ Areas of Expertise:
 
 # Past Experiences
 
-**McMaster University**
+## **McMaster University**
 
 Graduated from McMaster University Faculty of Engineering with a Bachelor of Technology in Biotechnology. 
 
@@ -30,7 +30,7 @@ Hands-on program through the W. Booth School of Engineering Practice and Technol
 * **Core areas:** Molecular/cell biology, biochemistry, bioprocess design & control, quality assurance, bioinformatics/data tools
 * **Management side:** Engineering economics, project & operations management, ethics, entrepreneurship
 
-**iGEM (McMaster SynBio)**
+## **iGEM (McMaster SynBio)**
 
 <img src="/assets/igem.png" alt="igem" style="max-width: 240px; height: auto;" />
 <img src="/assets/igempres.png" alt="igempres" style="max-width: 360px; height: auto;" />
@@ -44,6 +44,7 @@ From December 2024-November 2025, I co-led the Dry Lab Modelling subteam for McM
 Following model development, I presented the work with part of the team at the iGEM Grand Jamboree in Paris, France. 
 [View the iGEM Wiki](https://2025.igem.wiki/mcmasteru/model)
 
-**Nodwell Lab (University of Toronto)**
+## **Nodwell Lab (University of Toronto)**
+
 
 [Back home](/)
