@@ -23,6 +23,12 @@ Areas of Expertise:
 
 **McMaster University**
 
+Graduated from McMaster University Faculty of Engineering with a Bachelor of Technology in Biotechnology. 
+
+Hands-on program through the W. Booth School of Engineering Practice and Technology (SEPT) combining wet-lab biology, bioprocessing, and business/management—with mandatory co-op experience.
+
+* **Core areas:** Molecular/cell biology, biochemistry, bioprocess design & control, quality assurance, bioinformatics/data tools
+* **Management side:** Engineering economics, project & operations management, ethics, entrepreneurship
 
 **iGEM (McMaster SynBio)**
 
