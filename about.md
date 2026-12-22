@@ -25,7 +25,7 @@ Areas of Expertise:
 
 Graduated from McMaster University Faculty of Engineering with a Bachelor of Technology in Biotechnology. 
 
-Hands-on program through the W. Booth School of Engineering Practice and Technology (SEPT) combining wet-lab biology, bioprocessing, and business/management—with mandatory co-op experience.
+Hands-on program through the W. Booth School of Engineering Practice and Technology (SEPT) combining wet-lab biology, bioprocessing, and business/management with mandatory co-op experience.
 
 * **Core areas:** Molecular/cell biology, biochemistry, bioprocess design & control, quality assurance, bioinformatics/data tools
 * **Management side:** Engineering economics, project & operations management, ethics, entrepreneurship
@@ -46,5 +46,16 @@ Following model development, I presented the work with part of the team at the i
 
 ## **Nodwell Lab (University of Toronto)**
 
+I investigated microbial natural products at the intersection of synthetic biology, analytical chemistry, and computational metabolomics—from activating silent Streptomyces biosynthetic gene clusters to characterizing antifungals and scaling high-value disaccharides in 10 L bioreactors.
+
+Antifungal & Pathway Discovery: Mapped cryptic secondary metabolite pathways behind proprietary antifungals by pairing biochemical assays with computational LC-MS profiling.
+
+High-Throughput Synergy Screening: Built MIC assay pipelines across diverse fungal genera to generate quantitative compound-interaction datasets.
+
+Genome Mining & Metabolomics: Engineered Streptomyces spp. to wake silent BGCs and processed LC-MS data in MZmine (feature detection, alignment, quantification, differential analysis).
+
+Isolation & Annotation: Purified and characterized induced metabolites via reversed-phase chromatography, HPLC, and LC-MS alongside computational annotation workflows.
+
+Bioprocess Scale-Up: Optimized and scaled production of high-value disaccharides in S. venezuelae up to a 10 L bioreactor.
 
 [Back home](/)
