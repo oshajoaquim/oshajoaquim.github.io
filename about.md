@@ -46,16 +46,16 @@ Following model development, I presented the work with part of the team at the i
 
 ## **Nodwell Lab (University of Toronto)**
 
-I investigated microbial natural products at the intersection of synthetic biology, analytical chemistry, and computational metabolomics—from activating silent Streptomyces biosynthetic gene clusters to characterizing antifungals and scaling high-value disaccharides in 10 L bioreactors.
+I investigated microbial natural products at the intersection of microbiology, analytical chemistry, and computational metabolomics, from activating silent Streptomyces biosynthetic gene clusters to characterizing antifungals and scaling high-value disaccharides in 10 L bioreactors.
 
-Antifungal & Pathway Discovery: Mapped cryptic secondary metabolite pathways behind proprietary antifungals by pairing biochemical assays with computational LC-MS profiling.
+**Antifungal & Pathway Discovery:** Mapped cryptic secondary metabolite pathways behind proprietary antifungals by pairing biochemical assays with computational LC-MS profiling.
 
-High-Throughput Synergy Screening: Built MIC assay pipelines across diverse fungal genera to generate quantitative compound-interaction datasets.
+**High-Throughput Synergy Screening:** Built MIC assay pipelines across diverse fungal genera to generate quantitative compound-interaction datasets.
 
-Genome Mining & Metabolomics: Engineered Streptomyces spp. to wake silent BGCs and processed LC-MS data in MZmine (feature detection, alignment, quantification, differential analysis).
+**Genome Mining & Metabolomics:** Engineered Streptomyces spp. to wake silent BGCs and processed LC-MS data in MZmine (feature detection, alignment, quantification, differential analysis).
 
-Isolation & Annotation: Purified and characterized induced metabolites via reversed-phase chromatography, HPLC, and LC-MS alongside computational annotation workflows.
+**Isolation & Annotation:** Purified and characterized induced metabolites via reversed-phase chromatography, HPLC, and LC-MS alongside computational annotation workflows.
 
-Bioprocess Scale-Up: Optimized and scaled production of high-value disaccharides in S. venezuelae up to a 10 L bioreactor.
+**Bioprocess Scale-Up:** Optimized and scaled production of high-value disaccharides in S. venezuelae up to a 10 L bioreactor.
 
 [Back home](/)
