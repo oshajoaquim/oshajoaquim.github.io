@@ -2,7 +2,6 @@
 layout: default
 title: Home
 ---
-[Home](/) · [About](about/) · [Projects](projects/) · [Notes](notes/) · [Now](now/)
 
 <img src="/assets/osha.png" alt="Osha Joaquim" style="width: 100%; height: auto; border-radius: 8px;" />
 
