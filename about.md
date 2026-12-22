@@ -3,6 +3,7 @@ layout: default
 title: About
 permalink: /about/
 ---
+[Home](/) · [About](about/) · [Projects](projects/) · [Notes](notes/) · [Now](now/)
 
 # About Me
 I'm a M.S. Bioinformatics student at Georgia Tech with an integrated wet- and dry-lab biotechnology engineering background. 
