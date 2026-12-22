@@ -21,12 +21,19 @@ Areas of Expertise:
 
 # Past Experiences
 
+**McMaster University**
+
+
 **iGEM (McMaster SynBio)**
+
+<img src="/assets/igem.png" alt="igem" style="max-width: 240px; height: auto;" />
+
 From December 2024-November 2025, I co-led the Dry Lab Modelling subteam for McMaster SynBio's 11-month synthetic biology project, **Sterosaurus** as part of the International Genteically Engineered Machine competition. Focused on engineering *Chlamydomonas reinhardtii* for enhanced ergosterol production, I guided the team in developing and curating: 
 - Flux-Balance Analysis (FBA)
 - Kinetic Modelling
 - Molecular Dynamics (MD)
 - Biosystem/Financial Modelling
+
 Following model development, I presented the work with part of the team at the iGEM Grand Jamboree in Paris, France. 
 [View the iGEM Wiki](https://2025.igem.wiki/mcmasteru/model)
 
