@@ -6,6 +6,7 @@ title: Home
 [Home](/) · [About](about/) · [Projects](projects/) · [Notes](notes/) · [Now](now/)
 
 ![Osha Joaquim](/assets/osha.png) 
+<img src="/assets/osha.png" alt="Osha Joaquim" width="140" style="border-radius: 50%;" />
 
 # Osha Joaquim
 
