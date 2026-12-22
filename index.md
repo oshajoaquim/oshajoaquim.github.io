@@ -5,7 +5,7 @@ title: Home
 
 [Home](/) · [About](about/) · [Projects](projects/) · [Notes](notes/) · [Now](now/)
 
-![Osha Joaquim](/Users/oshajoaquim/Pictures/Osha_Headshot_DarkBackground.png)
+![Osha Joaquim](/assets/osha.png) 
 
 # Osha Joaquim
 
