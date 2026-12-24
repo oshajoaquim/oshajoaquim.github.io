@@ -12,7 +12,6 @@ I'm a Bioinformatics Graduate Student at **Georgia Tech** with a passion for tur
 ## Stack & Workflow
 
 <section class="stack">
-  <h3>Stack &amp; Workflow</h3>
   <ul class="stack-list">
     <li><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></li>
     <li><i class="devicon-r-original" aria-hidden="true"></i><span>R</span></li>
